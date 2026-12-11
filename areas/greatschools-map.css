@@ -1,0 +1,206 @@
+.gs-school-map {
+  --gs-surface: #fcf8ef;
+  --gs-control: #fff;
+  --gs-text: #352c21;
+  --gs-secondary: #4e5a51;
+  --gs-border: #d8cbb6;
+  --gs-pin: #244c43;
+  --gs-home: #97492e;
+  --gs-control-height: 44px;
+  --gs-panel-height: 380px;
+  box-sizing: border-box;
+  container: gs-school-map / inline-size;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1px solid var(--gs-border);
+  border-radius: 18px;
+  background: var(--gs-surface);
+  color: var(--gs-text);
+  font: 1rem/1.45 var(--gs-font, system-ui, sans-serif);
+}
+
+.gs-school-map [hidden] { display: none !important; }
+.gs-school-map h2 {
+  margin: 0 0 .55rem;
+  font: 400 clamp(2rem, 4.6vw, 3rem)/1.12 var(--gs-heading-font, Georgia, serif);
+  letter-spacing: -.035em;
+}
+.gs-school-map p { margin: 0 0 .85rem; }
+.gs-school-map a { color: inherit; text-underline-offset: .14em; }
+.gs-school-map :is(a, button, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--gs-pin);
+  outline-offset: 2px;
+}
+
+.gs-school-map__filters {
+  /* BoardUI Input and Select tokens for the static city page. */
+  --boardui-background-primary-default: #fff;
+  --boardui-background-primary-hover: #f7f7f7;
+  --boardui-background-tertiary-default: #ebebeb;
+  --boardui-text-primary: oklch(0.145 0 0);
+  --boardui-text-secondary: oklch(0.439 0 0);
+  --boardui-border-button-default: #ebebeb;
+  --boardui-border-button-hover: oklch(0.87 0 0);
+  --boardui-border-button-active: oklch(0.708 0 0);
+  --boardui-border-focus-ring: oklch(0.623 0.214 259.815);
+  --boardui-radius-2lg: 10px;
+  --boardui-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 7L7.29289 10.2929C7.68342 10.6834 8.31658 10.6834 8.70711 10.2929L12 7' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .65rem;
+  margin-block: 1.15rem;
+}
+.gs-school-map__filters label {
+  position: relative;
+  display: grid;
+  gap: .25rem;
+  min-inline-size: 0;
+  color: var(--boardui-text-primary);
+  font: 500 .875rem/1.25rem var(--gs-font, system-ui, sans-serif);
+}
+
+.gs-school-map__filters select,
+.gs-school-map__filters input {
+  appearance: none;
+  box-sizing: border-box;
+  block-size: var(--gs-control-height);
+  inline-size: 100%;
+  min-inline-size: 0;
+  margin: 0;
+  border: 1px solid var(--boardui-border-button-default);
+  border-radius: var(--boardui-radius-2lg);
+  color: var(--boardui-text-primary);
+  font: inherit;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+.gs-school-map__filters input {
+  padding-inline: .75rem;
+  border-color: var(--boardui-border-button-hover);
+  background: var(--boardui-background-tertiary-default);
+  font-weight: 400;
+}
+.gs-school-map__filters input::placeholder { color: var(--boardui-text-secondary); }
+.gs-school-map__filters input:hover { border-color: var(--boardui-border-button-active); }
+.gs-school-map__filters select {
+  padding-inline: .625rem 2rem;
+  background: var(--boardui-background-primary-default);
+  cursor: pointer;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.gs-school-map__filters select:hover {
+  border-color: var(--boardui-border-button-hover);
+  background: var(--boardui-background-primary-hover);
+}
+.gs-school-map__filters :is(input, select):focus-visible {
+  outline: 2px solid var(--boardui-border-focus-ring);
+  outline-offset: -2px;
+}
+.gs-school-map__filters label:has(> select)::after {
+  position: absolute;
+  inset-inline-end: .625rem;
+  inset-block-end: calc((var(--gs-control-height) - 16px) / 2);
+  inline-size: 16px;
+  block-size: 16px;
+  background: var(--boardui-text-secondary);
+  mask: var(--boardui-select-chevron) center / contain no-repeat;
+  content: "";
+  pointer-events: none;
+  transition: rotate 200ms ease;
+}
+
+@supports (appearance: base-select) and selector(::picker(select)) {
+  .gs-school-map__filters select,
+  .gs-school-map__filters select::picker(select) { appearance: base-select; }
+  .gs-school-map__filters select { min-inline-size: min(10rem, 100%); }
+  .gs-school-map__filters select::picker-icon { display: none; }
+  .gs-school-map__filters label:has(> select:open)::after { rotate: 180deg; }
+  .gs-school-map__filters select::picker(select) {
+    margin-block: .25rem;
+    padding: .25rem;
+    border: 1px solid var(--boardui-border-button-default);
+    border-radius: 14px;
+    background: var(--boardui-background-primary-default);
+    box-shadow: 0 1px 1px rgb(0 0 0 / .04), 0 4px 4px rgb(0 0 0 / .02);
+  }
+  .gs-school-map__filters option {
+    padding: .375rem .5rem;
+    border-radius: var(--boardui-radius-2lg);
+    color: var(--boardui-text-primary);
+  }
+  .gs-school-map__filters option:is(:checked, :hover, :focus-visible) {
+    background: var(--boardui-background-primary-hover);
+  }
+}
+
+@media (forced-colors: active) {
+  .gs-school-map__filters label:has(> select)::after { background: ButtonText; forced-color-adjust: none; }
+  .gs-school-map__filters :is(input, select):focus-visible { outline-color: Highlight; }
+}
+
+.gs-school-map button {
+  box-sizing: border-box;
+  block-size: var(--gs-control-height);
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  padding: .45rem .75rem;
+  border: 1px solid var(--gs-border);
+  border-radius: 8px;
+  background: var(--gs-control);
+  color: inherit;
+  font: inherit;
+}
+.gs-school-map button { cursor: pointer; }
+.gs-school-map button:disabled { opacity: .55; cursor: default; }
+.gs-school-map__count { margin-inline-start: auto; font-size: .83rem; }
+
+.gs-school-map__layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.gs-school-map__layout[data-list-only] { grid-template-columns: minmax(0, 1fr); }
+.gs-school-map__viewport,
+.gs-school-map__list { box-sizing: border-box; height: var(--gs-panel-height); margin: 0; border-radius: 12px; }
+.gs-school-map__viewport { isolation: isolate; }
+.gs-school-map__list {
+  overflow: auto;
+  padding: 0 10px;
+  border: 1px solid var(--gs-border);
+  background: var(--gs-control);
+  list-style: none;
+}
+.gs-school-map__row { display: flex; align-items: flex-start; gap: 10px; padding-block: 12px; }
+.gs-school-map__row + .gs-school-map__row { border-top: 1px solid var(--gs-border); }
+.gs-school-map__row > div { min-width: 0; overflow-wrap: anywhere; }
+.gs-school-map__row a { font-weight: 700; }
+.gs-school-map__row small { display: block; color: var(--gs-secondary); font-size: .82rem; }
+.gs-school-map__number,
+.gs-school-map .gs-school-map__pin {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gs-pin);
+  color: #fff;
+  font: 700 .8rem/1 var(--gs-font, system-ui, sans-serif);
+}
+.gs-school-map__number { flex: none; width: 24px; height: 24px; }
+.gs-school-map .gs-school-map__pin { box-sizing: border-box; border: 2px solid #fff; }
+.gs-school-map__home { color: var(--gs-home); filter: drop-shadow(0 2px 3px #32241966); }
+.gs-school-map__home svg { display: block; }
+.gs-school-map__credit,
+.gs-school-map__pager { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1rem; margin-top: 12px; }
+.gs-school-map__pager { justify-content: space-between; }
+.gs-school-map__provider { margin-inline-start: auto; }
+.gs-school-map__provider img { display: block; width: 110px; max-width: 100%; height: auto; }
+.gs-school-map__notice { font-size: .83rem; color: var(--gs-secondary); }
+#city-schools:has(.gs-school-map__credit) > #belton-school-directory { display: none; }
+
+@container gs-school-map (max-width: 640px) {
+  .gs-school-map__filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gs-school-map__filters :is(input, select) { font-size: max(1rem, 16px); }
+  .gs-school-map__filters > :is(button, .gs-school-map__count, .gs-school-map__search) { grid-column: 1 / -1; }
+  .gs-school-map__filters > button { justify-self: start; }
+  .gs-school-map__count { margin-inline-start: 0; }
+  .gs-school-map__layout { grid-template-columns: minmax(0, 1fr); }
+  .gs-school-map__viewport { height: 260px; }
+  .gs-school-map__list { height: auto; max-height: 345px; }
+  .gs-school-map__credit { align-items: flex-start; flex-direction: column; }
+  .gs-school-map__provider { margin-inline-start: 0; }
+}

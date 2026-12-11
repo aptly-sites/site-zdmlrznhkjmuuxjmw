@@ -1,0 +1,65 @@
+.city-guide{scroll-margin-top:7rem}
+.city-guide .section-heading{margin-bottom:1.2rem}
+.city-guide .section-heading h2{margin-bottom:.45rem}
+.city-guide .section-heading p:not(.eyebrow){max-width:66ch}
+.city-guide-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.85rem;margin:0;padding:0}
+.city-guide-grid>li{min-width:0;padding:1rem 1.15rem;border:1px solid #dfdcd6;border-radius:.7rem;background:#fff}
+.city-guide-grid h3{font-size:1.03rem;line-height:1.35;margin:0 0 .35rem}
+.city-guide-grid p{font-size:.9rem;line-height:1.45;margin:.25rem 0 0;overflow-wrap:anywhere}
+.city-guide a:not(.button){text-decoration:underline;text-underline-offset:.17em}
+.city-guide-note{border-left:3px solid #ad332e;background:#f6f1eb;padding:.85rem 1rem;max-width:75ch;margin:0 0 1rem}
+.city-guide-source{margin-top:1rem;font-size:.875rem}
+.city-guide-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+}
+.city-guide-photos figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #dfdcd6;
+  border-radius: .7rem;
+  background: #fff;
+}
+.city-guide-photos img,
+.city-guide-card-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  object-fit: cover;
+}
+.city-guide-card-photo {
+  margin-bottom: .75rem;
+  border-radius: .45rem;
+}
+.city-guide-photos figcaption {
+  padding: .65rem .85rem;
+  font-size: .9rem;
+  font-weight: 650;
+}
+.city-guide-photos + .city-guide-grid {
+  margin-top: 1.2rem;
+}
+@media (max-width: 620px) {
+  .city-guide-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .city-guide-photos figure:first-child {
+    grid-column: 1 / -1;
+  }
+}
+.city-guide-more summary,.city-mobile-nav summary{cursor:pointer}
+.city-guide-more summary{padding:.8rem 0;font-weight:650;margin-bottom:.5rem}
+.city-mobile-nav{display:none}
+#city-homes button[hidden]{display:none!important}
+@media(max-width:950px){
+.header .desktop-nav,.header .nav-actions{display:none!important}
+.city-mobile-nav{display:block;position:relative;margin-left:auto;color:#222}
+.city-mobile-nav summary{padding:.65rem .85rem;background:#fff;border:1px solid #dedbd5;border-radius:.4rem}
+.city-mobile-nav nav{position:absolute;right:0;min-width:12rem;background:#fff;border:1px solid #dedbd5;border-radius:.4rem;padding:.45rem;box-shadow:0 .6rem 1.6rem #0002}
+.city-mobile-nav nav a{display:block;padding:.55rem;color:#222}
+}
+.city-guide-links{display:flex;flex-wrap:wrap;gap:.6rem 1.15rem;padding-block:1rem;border-block:1px solid #dfdcd6}
+.city-guide-links a{font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+.city-share-status{font-size:.8rem}

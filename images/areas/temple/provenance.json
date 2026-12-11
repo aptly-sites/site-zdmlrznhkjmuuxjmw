@@ -1,0 +1,288 @@
+{
+  "1914 Coffee House": {
+    "credit": "Spradley Properties, Hidden Gems",
+    "file": "1914-coffee-house.jpg",
+    "kind": "video still",
+    "objectPosition": "center 65%",
+    "source": "https://www.tiktok.com/@spradley.properties/video/7597862589850258743"
+  },
+  "Butcher Baker": {
+    "credit": "Spradley Properties, Hidden Gems",
+    "file": "butcher-baker.jpg",
+    "kind": "video still",
+    "objectPosition": "center 43%",
+    "source": "https://www.tiktok.com/@spradley.properties/video/7587086709498662175"
+  },
+  "Crossroads Park": {
+    "bounds": [
+      -97.4320404,
+      31.1118687,
+      -97.3826065,
+      31.1356726
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "crossroads-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.4320404%2C31.1118687%2C-97.3826065%2C31.1356726&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Echo Village Trail": {
+    "bounds": [
+      -97.3599031,
+      31.0463603,
+      -97.3578031,
+      31.0473724
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "echo-village-trail.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3599031%2C31.0463603%2C-97.3578031%2C31.0473724&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Ferguson Park": {
+    "bounds": [
+      -97.3297416,
+      31.0916939,
+      -97.3243908,
+      31.0942713
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "ferguson-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3297416%2C31.0916939%2C-97.3243908%2C31.0942713&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "HTeaO": {
+    "credit": "Spradley Properties, Hidden Gems",
+    "file": "hteao.jpg",
+    "kind": "video still",
+    "objectPosition": "center 29%",
+    "source": "https://www.tiktok.com/@spradley.properties/video/7574506880916065550"
+  },
+  "Jackson Park": {
+    "bounds": [
+      -97.3380166,
+      31.1050273,
+      -97.3334267,
+      31.1072379
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "jackson-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3380166%2C31.1050273%2C-97.3334267%2C31.1072379&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Jaycee Park": {
+    "bounds": [
+      -97.375278,
+      31.0780964,
+      -97.3710057,
+      31.0801546
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "jaycee-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.375278%2C31.0780964%2C-97.3710057%2C31.0801546&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Jefferson Park": {
+    "bounds": [
+      -97.343452,
+      31.1199697,
+      -97.3409274,
+      31.1211854
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "jefferson-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.343452%2C31.1199697%2C-97.3409274%2C31.1211854&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Jones Park": {
+    "bounds": [
+      -97.356488,
+      31.0914924,
+      -97.3534341,
+      31.0929634
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "jones-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.356488%2C31.0914924%2C-97.3534341%2C31.0929634&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Lions Park": {
+    "bounds": [
+      -97.4115869,
+      31.0585353,
+      -97.3932499,
+      31.0673708
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "lions-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.4115869%2C31.0585353%2C-97.3932499%2C31.0673708&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Live Oak Ridge Park": {
+    "bounds": [
+      -97.477728,
+      31.1140492,
+      -97.4692407,
+      31.1181365
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "live-oak-ridge-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.477728%2C31.1140492%2C-97.4692407%2C31.1181365&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Lollipops Chicken & Burgers": {
+    "credit": "Spradley Properties, Hidden Gems",
+    "file": "lollipops-chicken-burgers.jpg",
+    "kind": "video still",
+    "objectPosition": "center 66%",
+    "source": "https://www.tiktok.com/@spradley.properties/video/7618327821944950029"
+  },
+  "Miller Park": {
+    "bounds": [
+      -97.3379306,
+      31.1132407,
+      -97.327916,
+      31.1180634
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "miller-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3379306%2C31.1132407%2C-97.327916%2C31.1180634&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Miller Springs": {
+    "bounds": [
+      -97.4846191,
+      31.1001948,
+      -97.4448632,
+      31.1193413
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "miller-springs.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.4846191%2C31.1001948%2C-97.4448632%2C31.1193413&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Oak Creek Park": {
+    "bounds": [
+      -97.380985,
+      31.068969,
+      -97.3759874,
+      31.0713769
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "oak-creek-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.380985%2C31.068969%2C-97.3759874%2C31.0713769&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Optimist Park": {
+    "bounds": [
+      -97.3468225,
+      31.1114723,
+      -97.3434389,
+      31.1131018
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "optimist-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3468225%2C31.1114723%2C-97.3434389%2C31.1131018&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Pepper Creek Hike & Bike": {
+    "credit": "https://commons.wikimedia.org/wiki/File:Pepper_Creek_Hike_and_Bike_Trail_Bridge.jpg",
+    "file": "pepper-creek-hike-bike.jpg",
+    "kind": "photo",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pepper_Creek_Hike_and_Bike_Trail_Bridge.jpg"
+  },
+  "Silverstone Park": {
+    "bounds": [
+      -97.3654993,
+      31.0499429,
+      -97.3603446,
+      31.052427
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "silverstone-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3654993%2C31.0499429%2C-97.3603446%2C31.052427&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "South Temple Park": {
+    "bounds": [
+      -97.3736386,
+      31.0423229,
+      -97.355464,
+      31.0510816
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "south-temple-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3736386%2C31.0423229%2C-97.355464%2C31.0510816&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Terrace Gardens Park Trail": {
+    "bounds": [
+      -97.3785065,
+      31.0628851,
+      -97.3764065,
+      31.063897
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "terrace-gardens-park-trail.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3785065%2C31.0628851%2C-97.3764065%2C31.063897&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Valley Ranch Park": {
+    "bounds": [
+      -97.4124874,
+      31.0323797,
+      -97.4029644,
+      31.0369697
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "valley-ranch-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.4124874%2C31.0323797%2C-97.4029644%2C31.0369697&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "West Temple Park": {
+    "bounds": [
+      -97.4371179,
+      31.1188186,
+      -97.425011,
+      31.1246486
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "west-temple-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.4371179%2C31.1188186%2C-97.425011%2C31.1246486&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Western Hills Park": {
+    "bounds": [
+      -97.3931906,
+      31.1038816,
+      -97.3886053,
+      31.10609
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "western-hills-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3931906%2C31.1038816%2C-97.3886053%2C31.10609&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Wilson Park": {
+    "bounds": [
+      -97.3315703,
+      31.0824317,
+      -97.3114259,
+      31.0921356
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "wilson-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.3315703%2C31.0824317%2C-97.3114259%2C31.0921356&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  },
+  "Woodbridge Park": {
+    "bounds": [
+      -97.380185,
+      31.1102688,
+      -97.3734416,
+      31.1135164
+    ],
+    "credit": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "file": "woodbridge-park.jpg",
+    "kind": "aerial",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-97.380185%2C31.1102688%2C-97.3734416%2C31.1135164&bboxSR=4326&imageSR=3857&size=768%2C432&format=jpg&f=image"
+  }
+}

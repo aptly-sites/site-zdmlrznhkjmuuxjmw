@@ -64,3 +64,124 @@ main img[src*="/images/office.webp"],main img[src*="/images/spradley-office-cont
 @media(max-width:600px){
   .film-hero .hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.88) 75%,#191919 100%)}
 }
+
+:root {
+  /* Board UI form tokens, shared across the site. */
+  --boardui-background-primary-default: #fff;
+  --boardui-background-primary-hover: #f7f7f7;
+  --boardui-background-tertiary-default: #ebebeb;
+  --boardui-text-primary: oklch(0.145 0 0);
+  --boardui-text-secondary: oklch(0.439 0 0);
+  --boardui-border-button-default: #ebebeb;
+  --boardui-border-button-hover: oklch(0.87 0 0);
+  --boardui-border-button-active: oklch(0.708 0 0);
+  --boardui-border-focus-ring: oklch(0.623 0.214 259.815);
+  --boardui-radius-2lg: 10px;
+  --boardui-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 7L7.29289 10.2929C7.68342 10.6834 8.31658 10.6834 8.70711 10.2929L12 7' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+
+  --boardui-select-chevron-fallback: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none'%3E%3Cpath d='M4 7L7.29289 10.2929C7.68342 10.6834 8.31658 10.6834 8.70711 10.2929L12 7' stroke='%23636363' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* Use one chevron for school dropdowns too; their older stylesheet supplies a second. */
+:root body .gs-school-map__filters label:has(> select)::after { content: none; }
+
+/* Native keyboard, touch and form semantics, with the same trigger in every form. */
+:root body select:not([multiple]):not([size]) {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  block-size: 44px;
+  min-block-size: 44px;
+  max-inline-size: 100%;
+  padding-block: 0;
+  padding-inline: .625rem 2rem;
+  border: 1px solid var(--boardui-border-button-default);
+  border-radius: var(--boardui-radius-2lg);
+  background-color: var(--boardui-background-primary-default);
+  background-image: var(--boardui-select-chevron-fallback);
+  background-repeat: no-repeat;
+  background-position: right .625rem center;
+  background-size: 16px 16px;
+  color: var(--boardui-text-primary);
+  font-family: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-align: start;
+  text-align-last: start;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+:root body :is(.native-lead-form,.gs-school-map__filters,.city-section-nav,.legacy-filters) select:not([multiple]):not([size]) {
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+:root body .gs-school-map__filters select:not([multiple]):not([size]) { min-inline-size: min(10rem, 100%); }
+:root body select:not([multiple]):not([size]):enabled:hover {
+  border-color: var(--boardui-border-button-hover);
+  background-color: var(--boardui-background-primary-hover);
+}
+:root body select:not([multiple]):not([size]):focus-visible {
+  outline: 2px solid var(--boardui-border-focus-ring);
+  outline-offset: -2px;
+}
+:root body select:not([multiple]):not([size]):disabled {
+  color: var(--boardui-text-secondary);
+  background-color: var(--boardui-background-primary-hover);
+  cursor: not-allowed;
+}
+@supports (appearance: base-select) and selector(::picker(select)) {
+  :root body select:not([multiple]):not([size]),
+  :root body select:not([multiple]):not([size])::picker(select) { appearance: base-select; }
+  :root body select:not([multiple]):not([size]) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .375rem;
+    padding-inline: .625rem;
+    background-image: none;
+  }
+  :root body select:not([multiple]):not([size])::picker-icon {
+    display: block;
+    flex: none;
+    inline-size: 16px;
+    block-size: 16px;
+    margin: 0;
+    background: var(--boardui-text-secondary);
+    mask: var(--boardui-select-chevron) center / contain no-repeat;
+    content: "";
+    transition: rotate 200ms ease;
+  }
+  :root body select:not([multiple]):not([size]):open::picker-icon { rotate: 180deg; }
+  :root body select:not([multiple]):not([size])::picker(select) {
+    max-inline-size: calc(100vw - 1rem);
+    margin-block: .25rem;
+    padding: .25rem;
+    border: 1px solid var(--boardui-border-button-default);
+    border-radius: 14px;
+    background: var(--boardui-background-primary-default);
+    box-shadow: 0 1px 1px rgb(0 0 0 / .04), 0 4px 4px rgb(0 0 0 / .02);
+  }
+  :root body select:not([multiple]):not([size]) option {
+    padding: .375rem .5rem;
+    border-radius: var(--boardui-radius-2lg);
+    color: var(--boardui-text-primary);
+    white-space: normal;
+  }
+  :root body select:not([multiple]):not([size]) option:is(:checked, :hover, :focus-visible) {
+    background: var(--boardui-background-primary-hover);
+  }
+}
+@media (forced-colors: active) {
+  :root body select:not([multiple]):not([size]) {
+    appearance: auto;
+    background-image: none;
+  }
+  :root body select:not([multiple]):not([size]):focus-visible { outline-color: Highlight; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root body select:not([multiple]):not([size]),
+  :root body select:not([multiple]):not([size])::picker-icon { transition: none; }
+}

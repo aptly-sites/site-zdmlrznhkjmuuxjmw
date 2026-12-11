@@ -1,0 +1,28 @@
+/* Static legacy URLs use the existing Spradley typography, palette and Board UI form styles. */
+.legacy-contact-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4.5rem);align-items:start}
+.legacy-contact-layout>.contact-form{border:1px solid #e0dbd4;box-shadow:0 12px 35px #251b1410;scroll-margin-top:7rem}
+.legacy-contact-layout .contact-form-heading h2{font-size:clamp(1.75rem,4vw,2.6rem);line-height:1.1;margin:.4rem 0 .75rem}
+.legacy-contact-step{min-inline-size:0;margin:0 0 1.4rem;padding:0 0 1.4rem;border:0;border-bottom:1px solid #ebe5de}
+.legacy-contact-step legend{float:inline-start;width:100%;font-weight:650;font-size:1.125rem;margin-bottom:.75rem}
+.legacy-contact-step legend+.contact-form-grid{clear:both}
+.legacy-contact-aside{display:grid;gap:1.25rem;min-width:0}
+.legacy-office-card,.legacy-resident-card,.legacy-maintenance-card{border:1px solid #e0dbd4;border-radius:1rem;background:white;overflow:hidden}
+.legacy-office-photo{display:block}
+.legacy-office-photo img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+.legacy-office-copy,.legacy-resident-card,.legacy-maintenance-card{padding:clamp(1.15rem,3vw,2rem)}
+.legacy-office-copy address{font-style:normal}
+.legacy-office-copy h2,.legacy-resident-card h2,.legacy-maintenance-card h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2;margin:.45rem 0 .8rem}
+.legacy-office-copy p,.legacy-resident-card p,.legacy-maintenance-card p,.legacy-maintenance-card li{line-height:1.55;margin:.45rem 0}
+.legacy-office-copy a,.legacy-resident-card a,.legacy-maintenance-card a,.legacy-maintenance-help a,.legacy-inquiry-retry{text-decoration:underline;text-underline-offset:.2em}
+.legacy-inquiry-retry{border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.legacy-maintenance-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.35rem}
+.legacy-maintenance-actions .button{white-space:normal;text-align:center}
+.legacy-maintenance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem;align-items:start}
+.legacy-maintenance-urgent{border-top:4px solid #b5101a}
+.legacy-maintenance-card ul{list-style:disc outside;padding-left:1.25rem;margin:.8rem 0}
+.legacy-maintenance-help{padding-bottom:clamp(2rem,7vw,4.5rem)}
+.legacy-maintenance-help h2{font-size:1.4rem;margin:0 0 .55rem}
+.legacy-maintenance-help p{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem}
+@media(max-width:760px){.legacy-contact-layout,.legacy-maintenance-grid{grid-template-columns:1fr}.legacy-contact-aside{grid-row:1}.legacy-office-photo img{max-height:13rem}}
+
+.legacy-contact-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.25rem}.legacy-contact-actions .button{white-space:normal;text-align:center}

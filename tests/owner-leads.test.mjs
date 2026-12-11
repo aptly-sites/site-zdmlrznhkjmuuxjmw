@@ -57,3 +57,35 @@ test('upstream failure never reports success',async()=>{
  const original=globalThis.fetch;globalThis.fetch=async()=>Response.json({error:{code:'FORBIDDEN'}},{status:403});
  try {assert.equal((await onRequestPost({request:request(),env:{APTLY_TOKEN:'fake'}})).status,502);} finally {globalThis.fetch=original;}
 });
+
+test('email-only leads are accepted; missing email and invalid optional phones are rejected',()=>{
+ const lead=normalizeLead({...body,phone:'',smsConsent:true},request());
+ assert.equal(lead.email,body.email);assert.equal(lead.phone,'');assert.equal(lead.smsConsent,false);
+ assert.match(prepareCard(fields,lead).card.notes,/Phone: Not provided/);
+ assert.throws(()=>normalizeLead({...body,email:'',phone:'2025550147'},request()),/name and email/);
+ assert.throws(()=>normalizeLead({...body,phone:'letters'},request()),/valid phone number or leave it blank/);
+ assert.equal(normalizeLead({...body,smsConsent:true},request()).smsConsent,true);
+});
+
+test('email-only contact upsert omits phone and preserves linked Owner card mapping',async()=>{
+ const original=globalThis.fetch,calls=[];
+ globalThis.fetch=async(url,init)=>{calls.push({url,init});return Response.json(url.includes('/schema/')?fields:url.endsWith('/configuration')?{data:{fields}}:url.endsWith('/contacts')?{_id:'contact-id'}:{data:{_id:'card-id'}});};
+ try {
+  const r=await onRequestPost({request:request({...body,phone:'',smsConsent:true}),env:{APTLY_TOKEN:'fake'}});
+  assert.equal(r.status,200);
+  const contact=JSON.parse(calls.find(c=>c.url.endsWith('/contacts')).init.body);
+  assert.equal(contact.email,body.email);assert(!Object.hasOwn(contact,'phone'));
+  const card=JSON.parse(calls.find(c=>c.url.endsWith('/api/board/'+BOARD_ID)).init.body);
+  assert.deepEqual(card.owners,[{_id:'contact-id'}]);assert.match(card.notes,/SMS consent: No/);
+ } finally {globalThis.fetch=original;}
+});
+
+test('stale service choice gives a useful 400 and never writes a contact or card',async()=>{
+ const original=globalThis.fetch,calls=[];
+ globalThis.fetch=async(url,init)=>{calls.push({url,init});return Response.json(url.includes('/schema/')?fields:{data:{fields}});};
+ try {
+  const r=await onRequestPost({request:request({...body,goal:'Full-service property management'}),env:{APTLY_TOKEN:'fake'}});
+  assert.equal(r.status,400);assert.match((await r.json()).message,/select an available service/);
+  assert.equal(calls.length,2);assert(calls.every(x=>!x.init.method));
+ } finally {globalThis.fetch=original;}
+});

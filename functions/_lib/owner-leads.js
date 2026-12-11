@@ -44,8 +44,11 @@ export function normalizeLead(body, request) {
   if (!body || typeof body !== 'object' || Array.isArray(body)) throw new Error('Please review the form.');
   const firstName = clean(body.firstName,70), lastName = clean(body.lastName,70);
   const email = clean(body.email,180).toLowerCase(), phone = clean(body.phone,40);
-  if (!firstName || !lastName || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !/^\+?[\d\s().-]{7,40}$/.test(phone) || phone.replace(/\D/g,'').length < 7 || body.termsAccepted !== true) {
-    throw new Error('Please enter your name, email, phone, and accept the terms.');
+  if (!firstName || !lastName || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || body.termsAccepted !== true) {
+    throw new Error('Please enter your name and email, and accept the terms.');
+  }
+  if (phone && (!/^\+?[\d\s().-]{7,40}$/.test(phone) || phone.replace(/\D/g,'').length < 7)) {
+    throw new Error('Enter a valid phone number or leave it blank.');
   }
   let pageUrl;
   try {
@@ -65,7 +68,7 @@ export function normalizeLead(body, request) {
     propertyStatus:clean(body.propertyStatus,100), propertyType:clean(body.propertyType,80), bedrooms:numeric(body.bedrooms,100), bathrooms:numeric(body.bathrooms,100),
     squareFeet:numeric(body.squareFeet,10000000), monthlyRent:numeric(body.monthlyRent,10000000),
     formSource:clean(body.formSource,180) || 'Website inquiry',pageTitle:clean(body.pageTitle,200),
-    smsConsent:body.smsConsent === true, termsAccepted:true,
+    smsConsent:!!phone && body.smsConsent === true, termsAccepted:true,
     calculator:calculator ? {name:clean(calculator.name,160),inputs:entries(calculator.inputs),results:entries(calculator.results)} : null
   };
 }
@@ -79,7 +82,7 @@ export function prepareCard(fields, lead) {
   if (newStage === undefined) throw new Error('Owner Leads is missing the New Leads option.');
   const card = {name:`${lead.firstName} ${lead.lastName} – ${lead.address || lead.formSource}`.slice(0,250),[fieldKey(stage)]:newStage};
   const notes = ['WEBSITE INQUIRY','',`Form: ${lead.formSource}`,`Page: ${lead.pageTitle}`,`URL: ${lead.pageUrl}`,'',
-    `Name: ${lead.firstName} ${lead.lastName}`,`Email: ${lead.email}`,`Phone: ${lead.phone}`,
+    `Name: ${lead.firstName} ${lead.lastName}`,`Email: ${lead.email}`,`Phone: ${lead.phone || 'Not provided'}`,
     `Terms accepted: Yes`, `SMS consent: ${lead.smsConsent ? 'Yes' : 'No'}`, `Submitted: ${new Date().toISOString()}`,'',
     `Rental property address: ${lead.address || 'Not provided'}`, `Service: ${lead.goal || 'Not provided'}`,
     `Property status: ${lead.propertyStatus || 'Not provided'}`, `Property type: ${lead.propertyType || 'Not provided'}`,`Beds: ${lead.bedrooms ?? 'Not provided'}`,`Baths: ${lead.bathrooms ?? 'Not provided'}`,

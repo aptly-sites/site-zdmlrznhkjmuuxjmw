@@ -1,0 +1,15 @@
+.company-nav{position:relative;min-width:0}
+.company-nav>summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer}
+.company-nav>summary::-webkit-details-marker{display:none}
+.company-nav>summary:after{content:"";display:inline-block;width:7px;height:7px;flex:0 0 7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg);margin-left:1px}
+.company-nav[open]>summary:after{transform:translateY(2px) rotate(225deg)}
+.company-nav>summary:focus-visible,.company-nav-links a:focus-visible{outline:2px solid #a50f1a;outline-offset:3px}
+.desktop-nav .company-nav>summary{min-height:42px;color:inherit;font:inherit;font-size:inherit;font-weight:inherit;white-space:nowrap}
+.desktop-nav .company-nav:not([open])>.company-nav-links{display:none}
+.desktop-nav .company-nav-links{position:absolute;left:-12px;top:calc(100% + 8px);width:12rem;max-width:calc(100vw - 36px);padding:7px;background:#fff;border:1px solid #e7e1da;border-radius:12px;box-shadow:0 12px 36px #24181824;z-index:12}
+.header .company-nav-links a{display:block;padding:10px 12px;border-radius:7px;text-decoration:none;color:#272323;white-space:nowrap}
+.header .company-nav-links a:is(:hover,:focus-visible){background:#f5efec;color:#940e1b}
+.city-mobile-nav .company-nav>summary{background:transparent;border:0;border-radius:6px;justify-content:space-between;min-height:44px;padding:10px .55rem;font:inherit}
+.city-mobile-nav .company-nav .company-nav-links{padding-left:.55rem}
+.mobile-panel .company-nav>summary{justify-content:space-between}
+.mobile-panel .company-nav:not([open])>.company-nav-links{display:none}

@@ -2,7 +2,7 @@
 // including its in-memory 5-minute cache pattern, same as the source app's Server Components
 // used). Reads Spradley's own Rent Manager feed directly — this site does not use Aptly's
 // portal listings feed the way EquityTeam/Blue Crown do.
-import enrichment from './data/listing-locations.json';
+import enrichment from './data/listing-locations.json' with { type: 'json' };
 import { safeHttps } from './listing-utils.js';
 export { money } from './listing-utils.js';
 

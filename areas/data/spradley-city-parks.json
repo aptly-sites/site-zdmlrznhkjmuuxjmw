@@ -1,0 +1,1400 @@
+{
+  "generated": "2026-11-24",
+  "note": "Park lists taken from official city and Corps of Engineers pages read on 2026-11-24. No map coordinates: the sources do not publish them. Hours and closures not checked.",
+  "areas": {
+    "temple": {
+      "city": "Temple",
+      "note": "Partial list. Covers every park and trail in the city trails guide, plus Ferguson Park and Crossroads Park. The city has more parks than these; no single official page listing all of them was found.",
+      "parks": [
+        {
+          "id": "park-temple-01",
+          "name": "Conner Park",
+          "address": "408 Old Waco Dr.",
+          "size": "0.33-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-02",
+          "name": "Echo Village Trail",
+          "address": "5030 Stonehaven Dr.",
+          "size": "0.50-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-03",
+          "name": "FM 2305 Hike & Bike",
+          "address": "W. Hwy. 2305",
+          "size": "5.00-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-04",
+          "name": "Friar's Creek Hike & Bike #1",
+          "address": "5000 S. 5th St.",
+          "size": "3.65-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-05",
+          "name": "Friar's Creek Hike & Bike #2",
+          "address": "2264 S. 5th St.",
+          "size": "0.70-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-06",
+          "name": "Jackson Park",
+          "address": "925 N. 4th St.",
+          "size": "0.50-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-07",
+          "name": "Jaycee Park",
+          "address": "2302 W. Avenue Z",
+          "size": "0.43-mile trail",
+          "amenities": "Splash pad",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            },
+            {
+              "name": "City of Temple, splash pad notice",
+              "url": "https://www.templetx.gov/news_detail_T13_R186.php"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-08",
+          "name": "Jefferson Park",
+          "address": "2310 Monticello Rd.",
+          "size": "0.25-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-09",
+          "name": "Jones Park",
+          "address": "1102 W. Avenue H",
+          "size": "0.33-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-10",
+          "name": "Lions Park",
+          "address": "4320 Lions Park Rd.",
+          "size": "2.00-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-11",
+          "name": "Miller Park",
+          "address": "1919 N. 1st St.",
+          "size": "0.75-mile trail",
+          "amenities": "Splash pad",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            },
+            {
+              "name": "City of Temple, splash pad notice",
+              "url": "https://www.templetx.gov/news_detail_T13_R186.php"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-12",
+          "name": "Oak Creek Park",
+          "address": "2304 Forest Trail",
+          "size": "0.25-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-13",
+          "name": "Optimist Park",
+          "address": "820 W. Munroe Ave.",
+          "size": "0.25-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-14",
+          "name": "Pepper Creek Hike & Bike",
+          "address": "W. Hwy 2305",
+          "size": "3.50-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-15",
+          "name": "Silverstone Park",
+          "address": "404 Waters Dairy Rd.",
+          "size": "0.50-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-16",
+          "name": "South Temple Park",
+          "address": "5000 S. 5th St.",
+          "size": "49 acres; 0.75-mile trail",
+          "amenities": "18-hole disc golf course, playground, Lions Junction Family Water Park",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            },
+            {
+              "name": "Temple Parks and Leisure Services Guide",
+              "url": "https://issuu.com/playbyplay/docs/temple_texas_parks_and_leisure_guid/17"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-17",
+          "name": "Terrace Gardens Park Trail",
+          "address": "2015 Linwood Rd.",
+          "size": "0.25-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-18",
+          "name": "Valley Ranch Park",
+          "address": "7211 Dubose Rd.",
+          "size": "0.37-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-19",
+          "name": "West Temple Park",
+          "address": "121 S. Montpark Rd.",
+          "size": "1.00-mile trail",
+          "amenities": "Splash pad",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            },
+            {
+              "name": "City of Temple, splash pad notice",
+              "url": "https://www.templetx.gov/news_detail_T13_R186.php"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-20",
+          "name": "Western Hills Park",
+          "address": "4420 Gazelle Trail",
+          "size": "0.25-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-21",
+          "name": "Wilson Park",
+          "address": "2205 Curtis B. Elliott Dr.",
+          "size": "1.75-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-22",
+          "name": "Woodbridge Park",
+          "address": "3620 Whispering Oaks",
+          "size": "0.50-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-23",
+          "name": "Wyndham Hills Trail",
+          "address": "708 Wyndham Hill Pkwy.",
+          "size": "0.65-mile trail",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Temple, Temple Trails Guide",
+              "url": "https://cms9files.revize.com/templetxparks/Trails/Temple%20Trails%20Guide.pdf"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-24",
+          "name": "Ferguson Park",
+          "address": "1203 E. Adams Ave.",
+          "size": "10 acres",
+          "amenities": "Playground, 2 baseball fields, 2 picnic pavilions, splash pad",
+          "sources": [
+            {
+              "name": "Temple Parks, picnic pavilions page",
+              "url": "https://templeparks.com/facilities___rentals/picnic_pavilions.php"
+            },
+            {
+              "name": "City of Temple, splash pad notice",
+              "url": "https://www.templetx.gov/news_detail_T13_R186.php"
+            }
+          ]
+        },
+        {
+          "id": "park-temple-25",
+          "name": "Crossroads Park",
+          "address": "1020 Research Pkwy.",
+          "size": "260 acres",
+          "amenities": "Sports complex for baseball, softball, tennis and soccer; disc golf course",
+          "sources": [
+            {
+              "name": "Temple Parks athletics page; Crossroads Park facility profile; Adventure Temple brochure",
+              "url": "https://templeparks.com/athletics/"
+            }
+          ]
+        }
+      ]
+    },
+    "belton": {
+      "city": "Belton",
+      "note": "",
+      "parks": [
+        {
+          "id": "park-belton-01",
+          "name": "Beall Park",
+          "address": "420 E. 12th Avenue",
+          "size": "1.26 acres",
+          "amenities": "Picnic tables, playground area, large open space, large shaded areas",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-02",
+          "name": "Carla Kay Park",
+          "address": "905 Carla Kay Drive",
+          "size": "",
+          "amenities": "Swing set, picnic table, open space surrounded by mature trees",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-03",
+          "name": "Chisholm Trail Park",
+          "address": "3115 Dunns Canyon Road",
+          "size": "34.19 acres; 0.79-mile walking trail",
+          "amenities": "Baseball fields, soccer fields, basketball courts, large covered area, butterfly garden",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-04",
+          "name": "Continental Field",
+          "address": "14th and College",
+          "size": "",
+          "amenities": "Backstop for practice",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-05",
+          "name": "Griggs Field",
+          "address": "800 E. Avenue J",
+          "size": "",
+          "amenities": "Backstop for practice",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-06",
+          "name": "T.B. Harris Community Center",
+          "address": "401 N. Alexander Street",
+          "size": "",
+          "amenities": "Multi-use event center",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-07",
+          "name": "Harris Community Park",
+          "address": "312 N. Alexander Street",
+          "size": "",
+          "amenities": "Playground, benches, splash pad, butterfly garden, restrooms, picnic tables, pavilions",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-08",
+          "name": "Heritage Park",
+          "address": "1502 Park Avenue",
+          "size": "155 acres",
+          "amenities": "Athletic fields, picnic tables, grills, community garden, two pavilions, fishing dock, accessible playground",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-09",
+          "name": "Jaycee Field",
+          "address": "1002 W. Avenue I",
+          "size": "8.2 acres",
+          "amenities": "Baseball field, restrooms, concession building",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-10",
+          "name": "Jeff Hamilton Park",
+          "address": "1230 W. Avenue J",
+          "size": "0.25-mile walking trail",
+          "amenities": "Playground, open green space, seating areas",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-11",
+          "name": "The Landing at Creekside Park",
+          "address": "S. East Street",
+          "size": "About 2.8 acres",
+          "amenities": "Access to Nolan Creek",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-12",
+          "name": "Liberty Park",
+          "address": "700 Veterans Way",
+          "size": "16.5 acres",
+          "amenities": "Two pavilions, picnic tables, two playground areas, open green space; Nolan Creek trail runs through it",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-13",
+          "name": "Lions Field",
+          "address": "Smith Street & W. 5th Avenue",
+          "size": "",
+          "amenities": "Practice baseball field, basketball court",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-14",
+          "name": "Miller Heights Park",
+          "address": "2495 S. Miller Street",
+          "size": "6.2 acres; 0.59 miles of walking trails",
+          "amenities": "Picnic tables, grills, playground, basketball court, fitness station, butterfly garden",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-15",
+          "name": "Miller Springs Nature Center",
+          "address": "FM 2271, north of Lake Belton spillway",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-16",
+          "name": "Nolan Creek Hike and Bike Trail",
+          "address": "Liberty Park to the University of Mary Hardin-Baylor",
+          "size": "1.26 miles",
+          "amenities": "10 educational stations; passes through Harris Community Park, Yettie Polk Park and Liberty Park",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-17",
+          "name": "Nolan Creek Nature Trail",
+          "address": "1151 W. MLK Jr. Avenue",
+          "size": "0.25 miles",
+          "amenities": "Primitive trail",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-18",
+          "name": "Quail Meadows Park",
+          "address": "2606 1/2 Kneese Street",
+          "size": "About 2.5 acres; 0.23-mile asphalt trail",
+          "amenities": "Three small pavilions, picnic tables, half court, three playground areas",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-19",
+          "name": "South Wall Tiger Park",
+          "address": "1895 S. Wall Street",
+          "size": "",
+          "amenities": "Splash pad, half-court basketball, playground, covered picnic tables",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-20",
+          "name": "Yettie Polk Park",
+          "address": "101 S. Davis Street",
+          "size": "About 8 acres",
+          "amenities": "Two playgrounds, picnic tables, seating, basketball courts; Nolan Creek and the hike and bike trail run through it",
+          "sources": [
+            {
+              "name": "City of Belton parks page",
+              "url": "https://beltontexas.gov/departments/parks_and_recreation/parks.php"
+            }
+          ]
+        }
+      ]
+    },
+    "salado": {
+      "city": "Salado",
+      "note": "The Village names the Salado Sculpture Garden as a park but gives no address on its park-sites page; two other sources give different addresses.",
+      "parks": [
+        {
+          "id": "park-salado-01",
+          "name": "Pace Park",
+          "address": "100 Art Fair Road",
+          "size": "",
+          "amenities": "Creek swimming, historical landmarks, picnic tables, playground, pavilion, restrooms",
+          "sources": [
+            {
+              "name": "Village of Salado park sites",
+              "url": "https://www.saladotx.gov/parksites"
+            }
+          ]
+        },
+        {
+          "id": "park-salado-02",
+          "name": "Sirena Park",
+          "address": "380 S. Main Street",
+          "size": "",
+          "amenities": "Creek swimming, picnic tables, sculptures",
+          "sources": [
+            {
+              "name": "Village of Salado park sites",
+              "url": "https://www.saladotx.gov/parksites"
+            }
+          ]
+        },
+        {
+          "id": "park-salado-03",
+          "name": "Green Walking Bridge on Main Street",
+          "address": "110 N. Main Street",
+          "size": "",
+          "amenities": "Benches, pocket gardens, sculptures",
+          "sources": [
+            {
+              "name": "Village of Salado park sites",
+              "url": "https://www.saladotx.gov/parksites"
+            }
+          ]
+        },
+        {
+          "id": "park-salado-04",
+          "name": "Boles-Aiken Log Cabin",
+          "address": "101 Van Bibber Road",
+          "size": "",
+          "amenities": "Benches, historical landmark",
+          "sources": [
+            {
+              "name": "Village of Salado park sites",
+              "url": "https://www.saladotx.gov/parksites"
+            }
+          ]
+        },
+        {
+          "id": "park-salado-05",
+          "name": "Salado Sculpture Garden",
+          "address": "",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "Village of Salado parks and recreation (named, no address given)",
+              "url": "https://saladotx.gov/node/117"
+            }
+          ]
+        }
+      ]
+    },
+    "killeen": {
+      "city": "Killeen",
+      "note": "",
+      "parks": [
+        {
+          "id": "park-killeen-01",
+          "name": "AA Lane Neighborhood Park",
+          "address": "400 48th Street",
+          "size": "",
+          "amenities": "Baseball field, basketball court, open play area, pavilion rentals, picnic units, play units, shelters, softball field, tennis court",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-02",
+          "name": "Amphitheater",
+          "address": "2201 E. Veterans Memorial Blvd.",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-03",
+          "name": "Andy K. Wells Hike & Bike Trail",
+          "address": "2201 E. Veterans Memorial Blvd.",
+          "size": "2.5 miles",
+          "amenities": "Jogging/walking trail, open play area, pavilion rentals, picnic units, play units, restrooms, shelters",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-04",
+          "name": "Camacho Park Neighborhood Park",
+          "address": "1706 Walton Walker Dr.",
+          "size": "",
+          "amenities": "Picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-05",
+          "name": "Conder Community Park",
+          "address": "810 Conder Street",
+          "size": "",
+          "amenities": "Basketball court, grills, jogging/walking trail, open play area, pavilion rentals, picnic units, play units, pond, restrooms, soccer field, softball field",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-06",
+          "name": "Fox Creek Neighborhood Park",
+          "address": "1909 Grey Fox Trail",
+          "size": "",
+          "amenities": "Jogging/walking trail, picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-07",
+          "name": "General Cavazos Regional Trail",
+          "address": "3450 Robinett Road",
+          "size": "",
+          "amenities": "Jogging/walking trail",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-08",
+          "name": "Hunt Neighborhood Park",
+          "address": "2301 Hunt Drive",
+          "size": "",
+          "amenities": "Basketball courts, picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-09",
+          "name": "Iduma Neighborhood Park",
+          "address": "4400 Foster Lane",
+          "size": "",
+          "amenities": "Open play area, pavilion rentals, picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-10",
+          "name": "Killeen Athletic Complex",
+          "address": "2201 E. Veterans Memorial Blvd.",
+          "size": "",
+          "amenities": "Jogging/walking trail, pavilion rentals, picnic units, restrooms, shelters, softball fields, sand volleyball court",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-11",
+          "name": "Lions Club Community Park",
+          "address": "1600 E. Stan Schlueter Loop",
+          "size": "",
+          "amenities": "Baseball fields, basketball court, jogging/walking trail, open play area, pavilion rentals, picnic units, play units, restrooms, shelters, soccer fields, softball fields, swimming",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-12",
+          "name": "Lions Club Park Hike & Bike Trail",
+          "address": "1600 E. Stan Schlueter Loop",
+          "size": "1.4 miles",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-13",
+          "name": "Lions Neighborhood Park",
+          "address": "1307 Culp Ave.",
+          "size": "",
+          "amenities": "Basketball court, open play area, picnic units, play units, tennis court",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-14",
+          "name": "Long Branch Community Park",
+          "address": "1101 Branch Dr.",
+          "size": "",
+          "amenities": "Basketball court, grills, jogging/walking trail, open play area, pavilion rentals, picnic units, play units, restrooms, soccer fields, swimming, splash pad, tennis court",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-15",
+          "name": "Marlboro Neighborhood Park",
+          "address": "2902 E. Veterans Memorial Blvd.",
+          "size": "",
+          "amenities": "Basketball court, open play area, pavilion rentals, picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-16",
+          "name": "Maxdale Neighborhood Park",
+          "address": "2500 Westwood Dr.",
+          "size": "",
+          "amenities": "Basketball court, open play area, pavilion rentals, picnic units, play units, soccer field",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-17",
+          "name": "Mickey's Dog Park",
+          "address": "2201 E. Veterans Memorial Blvd.",
+          "size": "",
+          "amenities": "Picnic units, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-18",
+          "name": "Phyllis Neighborhood Park",
+          "address": "405 Phyllis Dr.",
+          "size": "",
+          "amenities": "Basketball court, open play area, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-19",
+          "name": "Purser Heritage Hike & Bike Trail",
+          "address": "8001 Pyrite Drive",
+          "size": "3.8 miles",
+          "amenities": "Jogging/walking trail",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-20",
+          "name": "Rotary Club Neighborhood Children's Park",
+          "address": "2201 E. Veterans Memorial Blvd.",
+          "size": "",
+          "amenities": "Jogging/walking trail, pavilion rentals, picnic units, play units, restrooms",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-21",
+          "name": "Santa Rosa Neighborhood Park",
+          "address": "901 Eva St.",
+          "size": "",
+          "amenities": "Open play area, play units, shelters",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-22",
+          "name": "Stewart Neighborhood Park",
+          "address": "1702 24th St.",
+          "size": "",
+          "amenities": "Open play area, play units",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        },
+        {
+          "id": "park-killeen-23",
+          "name": "Timber Ridge Neighborhood Park",
+          "address": "5402 White Rock Dr.",
+          "size": "",
+          "amenities": "Basketball courts, open play area, pavilion rentals, picnic units, play units, shelters, soccer field",
+          "sources": [
+            {
+              "name": "City of Killeen parks page",
+              "url": "https://killeentexas.gov/559/Parks"
+            }
+          ]
+        }
+      ]
+    },
+    "harker-heights": {
+      "city": "Harker Heights",
+      "note": "",
+      "parks": [
+        {
+          "id": "park-harker-heights-01",
+          "name": "Carl Levin Park",
+          "address": "400 Miller's Crossing",
+          "size": "",
+          "amenities": "Pool, pavilion, amphitheater, gazebo, community garden",
+          "sources": [
+            {
+              "name": "City of Harker Heights (park list and addresses; amenities from city park and rental pages)",
+              "url": "https://harkerheights.gov/index.php/programs-events/parks-watch-program"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-02",
+          "name": "Community Park",
+          "address": "1501 E FM 2410",
+          "size": "",
+          "amenities": "Baseball and softball fields, pavilion",
+          "sources": [
+            {
+              "name": "City of Harker Heights (park list and addresses; amenities from city park and rental pages)",
+              "url": "https://harkerheights.gov/index.php/programs-events/parks-watch-program"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-03",
+          "name": "Goode-Connell Park",
+          "address": "110 East Beeline",
+          "size": "",
+          "amenities": "Playground",
+          "sources": [
+            {
+              "name": "City of Harker Heights (park list and addresses; amenities from city park and rental pages)",
+              "url": "https://harkerheights.gov/index.php/programs-events/parks-watch-program"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-04",
+          "name": "Purser Family Park",
+          "address": "100 West Mountain Lion Road",
+          "size": "35 acres; 1-mile lighted trail",
+          "amenities": "Picnic units, playground, dog parks, two pavilions, disc golf course, restrooms",
+          "sources": [
+            {
+              "name": "City of Harker Heights, Purser Family Park",
+              "url": "https://www.harkerheights.gov/index.php/parks/purser-family-park-2"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-05",
+          "name": "Skipcha Park",
+          "address": "515 Prospector Trail",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Harker Heights (park list and addresses; amenities from city park and rental pages)",
+              "url": "https://harkerheights.gov/index.php/programs-events/parks-watch-program"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-06",
+          "name": "Kern Park",
+          "address": "400 South Ann Blvd",
+          "size": "",
+          "amenities": "Community garden, playground",
+          "sources": [
+            {
+              "name": "City of Harker Heights (park list and addresses; amenities from city park and rental pages)",
+              "url": "https://harkerheights.gov/index.php/programs-events/parks-watch-program"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-07",
+          "name": "Summit Soccer Complex",
+          "address": "401 North Amy Lane",
+          "size": "33 acres",
+          "amenities": "Soccer fields, concession and restroom building",
+          "sources": [
+            {
+              "name": "City of Harker Heights, Summit Soccer Complex",
+              "url": "https://harkerheights.gov/index.php/parks/summit-soccer-complex-2"
+            }
+          ]
+        },
+        {
+          "id": "park-harker-heights-08",
+          "name": "Dana Peak Park (Stillhouse Hollow Lake)",
+          "address": "3800 Comanche Gap Road",
+          "size": "",
+          "amenities": "Camping, boat landing, trails for hiking, biking and horseback, swim beach",
+          "sources": [
+            {
+              "name": "Tour Texas, Harker Heights attractions (Corps of Engineers park)",
+              "url": "https://www.tourtexas.com/destinations/harker-heights-attractions"
+            }
+          ]
+        }
+      ]
+    },
+    "troy": {
+      "city": "Troy",
+      "note": "Only one park could be confirmed. The City of Troy website did not load.",
+      "parks": [
+        {
+          "id": "park-troy-01",
+          "name": "Trojan Park",
+          "address": "110 E. Austin",
+          "size": "",
+          "amenities": "Splash pad",
+          "sources": [
+            {
+              "name": "TDLR project record, Troy Trojan Park splash pad (2016)",
+              "url": "https://www.tdlr.texas.gov/TABS/Projects/EABPRJB6805332"
+            }
+          ]
+        }
+      ]
+    },
+    "little-river-academy": {
+      "city": "Little River-Academy",
+      "note": "No official parks page was found for the city. Left empty rather than guessed.",
+      "parks": []
+    },
+    "morgans-point-resort": {
+      "city": "Morgan's Point Resort",
+      "note": "The city page names its parks but gives no addresses or amenities. Kleypas Park and marina addresses come from other records.",
+      "parks": [
+        {
+          "id": "park-morgans-point-resort-01",
+          "name": "John Ansay Park",
+          "address": "",
+          "size": "",
+          "amenities": "Ball park (reservable)",
+          "sources": [
+            {
+              "name": "City of Morgan's Point Resort, Parks & Recreation",
+              "url": "https://www.mprtx.gov/253/Parks-Recreation"
+            }
+          ]
+        },
+        {
+          "id": "park-morgans-point-resort-02",
+          "name": "Kleypas Park",
+          "address": "60 Morgan's Point Blvd.",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Morgan's Point Resort, Parks & Recreation",
+              "url": "https://www.mprtx.gov/253/Parks-Recreation"
+            },
+            {
+              "name": "TDLR project record, Kleypas Park (address)",
+              "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2020013455"
+            }
+          ]
+        },
+        {
+          "id": "park-morgans-point-resort-03",
+          "name": "Oakmont Park",
+          "address": "",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Morgan's Point Resort, Parks & Recreation",
+              "url": "https://www.mprtx.gov/253/Parks-Recreation"
+            }
+          ]
+        },
+        {
+          "id": "park-morgans-point-resort-04",
+          "name": "Morgan's Point Resort Marina",
+          "address": "16 Calamity Jane Dr.",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Morgan's Point Resort, Parks & Recreation",
+              "url": "https://www.mprtx.gov/253/Parks-Recreation"
+            },
+            {
+              "name": "Marinas.com listing (address)",
+              "url": "https://marinas.com/view/marina/2gc8nye_Morgans_Point_Resort_Marina_Morgans_Point_TX_United_States"
+            }
+          ]
+        },
+        {
+          "id": "park-morgans-point-resort-05",
+          "name": "Paddling Trails: Camp Kachina, Tanyard Springs, Mother Neff",
+          "address": "",
+          "size": "",
+          "amenities": "",
+          "sources": [
+            {
+              "name": "City of Morgan's Point Resort home page",
+              "url": "https://www.mprtx.gov/"
+            }
+          ]
+        },
+        {
+          "id": "park-morgans-point-resort-06",
+          "name": "Roger's Park (Belton Lake, Corps of Engineers)",
+          "address": "East bank, reached through Morgan's Point Resort",
+          "size": "",
+          "amenities": "2-lane boat ramp, vault toilet; no fee; open year-round",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        }
+      ]
+    },
+    "_belton-lake": {
+      "city": "Belton Lake (Corps of Engineers parks; usable on Temple, Belton and Morgan's Point Resort pages)",
+      "note": "",
+      "parks": [
+        {
+          "id": "park-belton-lake-01",
+          "name": "Cedar Ridge Park",
+          "address": "East side of lake",
+          "size": "",
+          "amenities": "64 RV sites, 4 tent sites, 8 screened shelters, swim beach, boat ramps, group shelters, pavilion",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-02",
+          "name": "Live Oak Ridge Park",
+          "address": "East shore, next to Belton Dam",
+          "size": "",
+          "amenities": "48 RV sites, restrooms with showers, 2-lane boat ramp",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-03",
+          "name": "Westcliff Park",
+          "address": "South side",
+          "size": "",
+          "amenities": "25 RV sites, tent sites, covered picnic tables, swim beach, 2-lane ramp",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-04",
+          "name": "White Flint Park",
+          "address": "Western shore, upper lake",
+          "size": "",
+          "amenities": "12 RV sites, 12 screened shelters, 2-lane ramp",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-05",
+          "name": "Winkler Park",
+          "address": "North of White Flint, upper lake",
+          "size": "",
+          "amenities": "14 non-electric RV/tent sites",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-06",
+          "name": "Temple's Lake Park",
+          "address": "East shoreline, in view of Belton Dam",
+          "size": "",
+          "amenities": "Covered picnic sites with grills, swim beach, sand volleyball, two 2-lane ramps, group pavilion",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-07",
+          "name": "Belton Lakeview Park",
+          "address": "South shoreline",
+          "size": "",
+          "amenities": "Picnic area, restroom, 2-lane ramp, two group pavilions; $5/day boat ramp fee",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-08",
+          "name": "Leona Park",
+          "address": "East side, under Highway 36",
+          "size": "",
+          "amenities": "2-lane boat ramp, vault toilet; no fee",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-09",
+          "name": "Arrowhead Point",
+          "address": "Former part of Temple's Lake Park",
+          "size": "",
+          "amenities": "2-lane boat ramp, vault toilet, hike along old roadbed; free",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-10",
+          "name": "McGregor Park",
+          "address": "",
+          "size": "",
+          "amenities": "Single-lane boat ramp, vault toilet, model aircraft airfield; free",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-11",
+          "name": "Owl Creek Park",
+          "address": "West bank",
+          "size": "",
+          "amenities": "8 picnic sites, vault toilet, 2-lane ramp; $5 fee",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-12",
+          "name": "Iron Bridge Park",
+          "address": "Upper lake, Leon River",
+          "size": "",
+          "amenities": "Picnic tables, small craft ramp, vault toilet; free",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        },
+        {
+          "id": "park-belton-lake-13",
+          "name": "Miller Springs",
+          "address": "At the dam outlet",
+          "size": "",
+          "amenities": "Picnic tables, vault toilet, access to Miller Springs Nature Area trail; free; 8 am to sunset",
+          "sources": [
+            {
+              "name": "U.S. Army Corps of Engineers, Belton Lake parks",
+              "url": "https://www.swf-wc.usace.army.mil/belton/Recreation/Parks/Corpsparks.shtml"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

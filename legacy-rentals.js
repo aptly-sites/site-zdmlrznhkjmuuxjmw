@@ -1,3 +1,5 @@
+import { listingPath } from '/listing-url.js';
+
 (() => {
   const result = document.querySelector('[data-rental-results]');
   const status = document.querySelector('[data-rental-status]');
@@ -25,7 +27,7 @@
     } catch {}
     const info = add(card,'div');
     const title = add(info,'h2');
-    const link = add(title,'a',item.address); link.href='/homes/'+item.id;
+    const link = add(title,'a',item.address); link.href=listingPath(item);
     add(info,'p',text(item.city));
     const facts = [
       Number.isFinite(item.rent) ? dollars.format(item.rent)+'/mo' : '',

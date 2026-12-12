@@ -36,6 +36,20 @@ main img[src*="/images/office.webp"],main img[src*="/images/spradley-office-cont
 .footer-community h3{margin:0}
 .footer-affiliations{grid-column:3;grid-row:1;margin:0;padding:0;background:transparent;border-radius:0;gap:24px}
 .footer-affiliations img{height:42px}
+.footer-equal-housing {
+  display: grid;
+  justify-items: center;
+  gap: .25rem;
+  width: 4.5rem;
+  color: #fff;
+  font-size: .625rem;
+  line-height: 1.15;
+  text-align: center;
+}
+.footer-equal-housing svg { width: 1.75rem; height: 1.75rem; }
+@media (max-width: 440px) {
+  .footer-connect .footer-affiliations { grid-column: 1 / -1; grid-row: auto; justify-self: end; }
+}
 .faq-section{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr) minmax(280px,.85fr);gap:36px;align-items:start}
 .home-reviews{padding:28px;background:#fff;border:1px solid #e5e5e5;border-radius:22px;min-width:0;box-shadow:0 10px 30px #00000005}
 .home-reviews h3{font-size:23px;letter-spacing:-.025em;margin:0 0 20px}
@@ -49,7 +63,7 @@ main img[src*="/images/office.webp"],main img[src*="/images/spradley-office-cont
 @media(max-width:900px){.company-values{padding:24px}.footer-social{flex-wrap:wrap}}
 @media(max-width:520px){.footer-social{max-width:190px}}
 .team-portrait img.team-original-photo{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.team-photo-placeholder{display:flex;align-items:center;justify-content:center;background:#e0d8d3;color:#8e2923;font-size:48px;font-weight:600;width:100%;height:100%}
+.team-photo-placeholder{display:flex;align-items:center;justify-content:center;background:#dedfe1;color:#a7252b;font-size:48px;font-weight:600;width:100%;height:100%}
 
 /* Keep controls usable on touch screens and avoid iOS input-focus zoom. */
 @media(max-width:1024px){
@@ -64,6 +78,7 @@ main img[src*="/images/office.webp"],main img[src*="/images/spradley-office-cont
 @media(max-width:600px){
   .film-hero .hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.06) 20%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.88) 75%,#191919 100%)}
 }
+
 
 :root {
   /* Board UI form tokens, shared across the site. */
@@ -184,4 +199,86 @@ main img[src*="/images/office.webp"],main img[src*="/images/spradley-office-cont
 @media (prefers-reduced-motion: reduce) {
   :root body select:not([multiple]):not([size]),
   :root body select:not([multiple]):not([size])::picker-icon { transition: none; }
+}
+
+.page-loading {
+  position: fixed;
+  z-index: 2000;
+  inset-inline-start: 50%;
+  inset-block-end: max(1.25rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: .35rem;
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+  padding: .75rem 1.15rem;
+  border: 1px solid #dedfe1;
+  border-radius: 12px;
+  background: #fff;
+  color: #252527;
+  box-shadow: 0 8px 32px rgb(37 37 39 / .18);
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  pointer-events: none;
+}
+.page-loading[hidden] { display: none; }
+.page-loading-art {
+  display: block;
+  width: 7rem;
+  height: 2.55rem;
+  perspective: 420px;
+}
+.page-loading-flip {
+  display: block;
+  position: relative;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: spradley-loading-flip 2.8s ease-in-out infinite;
+}
+.page-loading-cards,
+.page-loading-logo {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  backface-visibility: hidden;
+}
+.page-loading-logo { transform: rotateY(180deg); }
+.page-loading-logo img { width: 100%; height: auto; }
+.page-loading-cards i {
+  grid-area: 1 / 1;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 2px;
+  background: #3a3a3c;
+  transform: translate(-8px, 4px);
+}
+.page-loading-cards i:nth-child(2) {
+  background: #a1a1a3;
+  transform: translate(0, 0);
+}
+.page-loading-cards i:nth-child(3) {
+  background: #a7252b;
+  transform: translate(8px, -4px);
+}
+.page-loading-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@keyframes spradley-loading-flip {
+  0%, 20% { transform: rotateY(0); }
+  45%, 70% { transform: rotateY(180deg); }
+  95%, 100% { transform: rotateY(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-loading-flip { animation: none; }
+  .page-loading-cards { display: none; }
+  .page-loading-logo { transform: none; }
 }

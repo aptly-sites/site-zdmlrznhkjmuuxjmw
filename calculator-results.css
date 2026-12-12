@@ -1,0 +1,23 @@
+.calculator-email-results {
+  margin: 22px 0;
+  border: 1px solid #dedfe1;
+  border-radius: 14px;
+  background: #fff;
+  color: #252525;
+}
+.calculator-email-results summary {
+  display: list-item;
+  cursor: pointer;
+  padding: 15px 18px;
+  border-radius: inherit;
+  color: #96151b;
+  font-weight: 700;
+}
+.calculator-email-results summary:focus-visible {
+  outline: 2px solid #ae1820;
+  outline-offset: 3px;
+}
+.calculator-email-results[open] summary { border-radius: 14px 14px 0 0; }
+.calculator-email-results .calculator-email-form { padding: 0 18px 18px; }
+.calculator-email-form > p:first-child { margin: 0 0 14px; }
+.calculator-email-form .contact-form-status:empty { margin: 0; }

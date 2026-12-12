@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="176" viewBox="0 0 176 176">
+  <defs>
+    <g id="mark">
+      <path fill="#444446" d="M0 8h26v10H10v41H0z"/>
+      <path fill="#8b8b8d" d="M13 22h12v39h46v12H13z"/>
+      <path fill="#5d5d5f" d="M26 0h58v58H26z"/>
+    </g>
+  </defs>
+  <use href="#mark" transform="translate(21 19) scale(.55)"/>
+  <use href="#mark" transform="translate(109 107) scale(.55)"/>
+</svg>

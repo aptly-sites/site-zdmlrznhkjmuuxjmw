@@ -1,0 +1,40 @@
+#resident-how-to-videos,
+#resident-payment-video {
+  scroll-margin-top: 120px;
+}
+.resident-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.resident-video-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dedfe1;
+  border-radius: 14px;
+  background: #fff;
+}
+.resident-video-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #252527;
+}
+.resident-video-card__details {
+  padding: .85rem 1rem;
+}
+.resident-video-card__details h3 {
+  margin: 0 0 .35rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+.resident-video-card__details a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: .875rem;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}

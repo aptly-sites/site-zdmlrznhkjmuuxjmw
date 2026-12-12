@@ -1,6 +1,9 @@
 // Server-rendered Spradley listing details; gallery enhancement is kept in a standalone script.
 import { esc } from './esc.js';
-import { money, availability, tourInquiry, safeHttps, listingPhotos } from './listing-utils.js';
+import { money, availability, tourInquiry, safeHttps, listingPhotos, hasCoordinates } from './listing-utils.js';
+import { listingPath } from '../../listing-url.js';
+
+const siteOrigin = 'https://spradleyproperties.com';
 
 function factRow(label, value) {
   if (value === undefined || value === null || value === '') return '';
@@ -47,10 +50,10 @@ function keyFact(icon, value, label) {
 
 function renderShareButton(listing) {
   return `<span class="share-home"><button type="button" class="card-tool" data-share="${esc(
-    listing.id
+    listingPath(listing)
   )}" data-address="${esc(listing.address)}" aria-label="Share ${esc(listing.address)}"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg><span data-share-label>Share</span></button></span>`;
 }
-const SHARE_SCRIPT = `<script>document.querySelectorAll('[data-share]').forEach(function(btn){btn.addEventListener('click',function(){var url=window.location.origin+'/homes/'+btn.getAttribute('data-share');var label=btn.querySelector('[data-share-label]');(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(url):Promise.reject()).then(function(){if(label){label.textContent='Copied';setTimeout(function(){label.textContent='Share'},2500)}}).catch(function(){prompt('Copy this link',url)})})});</script>`;
+const SHARE_SCRIPT = `<script>document.querySelectorAll('[data-share]').forEach(function(btn){btn.addEventListener('click',function(){var url=new URL(btn.dataset.share,window.location.origin).href;var label=btn.querySelector('[data-share-label]');(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(url):Promise.reject()).then(function(){if(label){label.textContent='Copied';setTimeout(function(){label.textContent='Share'},2500)}}).catch(function(){prompt('Copy this link',url)})})});</script>`;
 
 function renderVirtualTour(url, address) {
   if (!url) return '';
@@ -64,35 +67,31 @@ function renderVirtualTour(url, address) {
 }
 
 function renderNearbySchools(listing) {
-  const hasCoords = Number.isFinite(listing.lat) && Number.isFinite(listing.lng) && listing.lat !== 0 && listing.lng !== 0;
+  const hasCoords = hasCoordinates(listing);
   const area =
     'https://www.google.com/maps/search/?api=1&query=' +
     encodeURIComponent(hasCoords ? `${listing.lat},${listing.lng}` : `${listing.address} ${listing.city}`);
-  return `<section class="rental-detail-section nearby-schools sp-ld-card" aria-labelledby="nearby-schools-title" data-schools="${esc(
-    listing.id
-  )}" data-has-coords="${hasCoords ? '1' : ''}"><p class="eyebrow">GET TO KNOW THE AREA</p><h2 id="nearby-schools-title">Nearby schools.</h2>
-  ${
-    hasCoords
-      ? `<div class="school-results" aria-live="polite" data-schools-results><p class="school-message">Loading nearby schools…</p></div>`
-      : `<p>Nearby school locations are unavailable for this address.</p>`
-  }
-  <div class="school-footer"><a class="text-link" href="${esc(area)}" target="_blank" rel="noreferrer">Explore the area ›</a></div>
-</section>`;
+  const widget = hasCoords
+    ? ` data-listing-schools="${esc(listing.id)}" data-lat="${esc(listing.lat)}" data-lng="${esc(listing.lng)}"`
+    : '';
+  return `<div id="nearby-schools"${widget}><section class="gs-school-map" aria-labelledby="nearby-schools-title">
+    <h2 id="nearby-schools-title">Nearby schools</h2>
+    <p>${hasCoords ? 'Confirm school attendance boundaries and enrollment with the district.' : 'Nearby school locations are unavailable for this address.'}</p>
+    <a href="${esc(area)}" target="_blank" rel="noreferrer">Explore the area ›</a>
+  </section></div>`;
 }
-const SCHOOLS_SCRIPT = `<script>document.querySelectorAll('[data-schools]').forEach(function(section){if(section.getAttribute('data-has-coords')!=='1')return;var id=section.getAttribute('data-schools');var box=section.querySelector('[data-schools-results]');fetch('/api/listings/'+encodeURIComponent(id)+'/schools',{cache:'no-store'}).then(function(r){return r.json()}).then(function(data){if(data.status!=='ready'||!Array.isArray(data.schools))throw 0;if(!data.schools.length){box.innerHTML='<p class="school-message">No nearby schools were returned within five miles.</p>';return}box.innerHTML='<ol class="school-list">'+data.schools.map(function(s,i){var meta=[s.type?s.type[0].toUpperCase()+s.type.slice(1):'',s.grades?'Grades '+s.grades:'',s.distance!=null?s.distance.toFixed(1)+' mi':''].filter(Boolean).join(' · ');return '<li><span class="school-list-number">'+(i+1)+'</span><div><a href="'+s.url+'" target="_blank" rel="nofollow noopener noreferrer">'+s.name+' ›</a><p>'+meta+'</p><p>'+(s.address||'')+'</p></div></li>'}).join('')+'</ol>'}).catch(function(){box.innerHTML='<div class="school-message"><h3>School information is currently unavailable.</h3><p>You can still explore the home’s location on the map.</p></div>'})});</script>`;
 
 function renderListingCardMini(l) {
   const photos = listingPhotos(l);
   const img = photos[0];
+  const href = esc(listingPath(l));
   return `<article id="home-${esc(l.id)}" class="listing-card rental-card" aria-label="${esc(l.address)}">
   <div class="rental-photo-carousel">${
     img
-      ? `<a href="/homes/${esc(l.id)}"><img src="${esc(img)}" alt="${esc(l.address)} — photo 1" loading="lazy"></a>`
+      ? `<a href="${href}"><img src="${esc(img)}" alt="${esc(l.address)} — photo 1" loading="lazy"></a>`
       : `<div class="photo-unavailable">Photos coming soon</div>`
   }<span class="available-label">${esc(availability(l))}</span></div>
-  <div class="listing-info"><p class="listing-price">${money(l.rent)} <span>/ month</span></p><a href="/homes/${esc(
-    l.id
-  )}"><h3>${esc(l.address)}</h3></a><p class="listing-city">${esc(l.city)}</p><div class="listing-specs"><span>${
+  <div class="listing-info"><p class="listing-price">${money(l.rent)} <span>/ month</span></p><a href="${href}"><h3>${esc(l.address)}</h3></a><p class="listing-city">${esc(l.city)}</p><div class="listing-specs"><span>${
     l.beds ?? '—'
   } beds</span><span>${l.baths ?? '—'} baths</span><span>${
     l.sqft === null ? 'Contact leasing' : l.sqft.toLocaleString()
@@ -100,20 +99,20 @@ function renderListingCardMini(l) {
     safeHttps(l.showing || '') || tourInquiry(l)
   )}">Tour</a>${
     safeHttps(l.apply) ? `<a href="${esc(safeHttps(l.apply))}">Apply</a>` : `<span aria-disabled="true">Apply</span>`
-  }<a href="/homes/${esc(l.id)}">View details <span aria-hidden="true">↗</span></a></div></div>
+  }<a href="${href}">View details <span aria-hidden="true">↗</span></a></div></div>
 </article>`;
 }
 
-// Mirrors generateMetadata() from app/homes/[id]/page.tsx.
-export function renderHomeMeta(detail, id) {
-  const url = 'https://spradleyproperties.com/homes/' + id;
+export function renderHomeMeta(detail, fallbackPath) {
   if (!detail) {
-    return { title: 'Rental home', description: 'Find your next home with Spradley Properties.', canonical: url, ogImage: '' };
+    return { title: 'Rental home', description: 'Find your next home with Spradley Properties.', canonical: siteOrigin + fallbackPath, ogImage: '' };
   }
+  const { address, city } = detail.listing;
+  const location = [address, city].filter(Boolean).join(', ');
   return {
-    title: detail.listing.address + ' | Homes for Rent',
-    description: (detail.description || '').slice(0, 155) || 'Find your next home with Spradley Properties.',
-    canonical: url,
+    title: location + ' | Spradley Properties',
+    description: (detail.description || '').slice(0, 155) || `Explore photos and rental details for ${location} with Spradley Properties.`,
+    canonical: siteOrigin + listingPath(detail.listing),
     ogImage: listingPhotos({ ...detail.listing, photos: detail.photos?.length ? detail.photos : detail.listing.photos })[0] || ''
   };
 }
@@ -145,7 +144,7 @@ export function renderHomeDetail(detail, related) {
     '@context': 'https://schema.org',
     '@type': 'RealEstateListing',
     name: address,
-    url: 'https://spradleyproperties.com/homes/' + l.id,
+    url: siteOrigin + listingPath(l),
     description,
     image: photos.slice(0, 4),
     ...(l.rent !== null ? { offers: { '@type': 'Offer', price: l.rent, priceCurrency: 'USD', businessFunction: 'http://purl.org/goodrelations/v1#LeaseOut' } } : {})
@@ -207,15 +206,15 @@ ${
         .join('')}</div></section>`
     : ''
 }
-${SHARE_SCRIPT}${SCHOOLS_SCRIPT}
+${SHARE_SCRIPT}
 </main>`;
 }
 
 export function renderHomeNotFound() {
   return `<main id="main" class="wrap section"><p class="eyebrow">LET’S FIND WHAT’S NEXT</p><h1>This home is no longer available.</h1><p>Explore our current listings to find another place to call home.</p><a class="button red" href="/homes">See available homes</a></main>`;
 }
-export function renderHomeError(id) {
-  return `<main id="main" class="wrap section"><h1>We couldn’t load this home.</h1><p>Please try again or contact our leasing team.</p><a href="/homes/${esc(
-    id
+export function renderHomeError(path) {
+  return `<main id="main" class="wrap section"><h1>We couldn’t load this home.</h1><p>Please try again or contact our leasing team.</p><a href="${esc(
+    path
   )}" class="error-link">Try again</a><a href="/homes" class="error-link">Back to available homes</a></main>`;
 }

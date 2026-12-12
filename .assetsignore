@@ -5,3 +5,6 @@ wrangler.json
 .dev.vars*
 .env*
 tests
+
+# Source handoff data; rendered city pages contain the public content.
+areas/data/

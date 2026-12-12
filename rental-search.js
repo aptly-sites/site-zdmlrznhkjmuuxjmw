@@ -1,3 +1,6 @@
+import { beginPageLoading } from '/page-loading.js';
+import { addRentalSpotlight } from '/rental-card-spotlight.js';
+import { listingPath } from '/listing-url.js';
 
 const page = document.querySelector('.rs-page');
 const $ = (selector, root = page) => root.querySelector(selector);
@@ -92,8 +95,11 @@ function histogram() {
 }
 function makeCard(h, comparison=false) {
   const card = node('article','rs-card');
-  if (!comparison) card.dataset.home=h.id;
-  const url='/homes/'+h.id, photos=photoUrls(h), media=node('div','rs-card-media');
+  if (!comparison) {
+    card.dataset.home=h.id;
+    addRentalSpotlight(card);
+  }
+  const url=listingPath(h), photos=photoUrls(h), media=node('div','rs-card-media');
   const pic=link('Photo unavailable',url);
   pic.setAttribute('aria-label','View details for '+h.address);
   media.append(pic); card.append(media);
@@ -253,6 +259,7 @@ addEventListener('popstate',()=>{if(loaded){readURL();render(false);}});
 async function load() {
   $('#rs-retry').hidden=true;status.textContent='Finding your next home…';
   cards.setAttribute('aria-busy', 'true');
+  const stopLoading = beginPageLoading('Loading available homes…', { announce: false });
   try {
     const res=await fetch('/api/listings',{signal:AbortSignal.timeout(14000)});
     if(!res.ok)throw Error('Listings unavailable');
@@ -262,6 +269,7 @@ async function load() {
   }catch{loaded=false;status.textContent='Current availability is temporarily unavailable.';$('#rs-retry').hidden=false;}
   finally {
     cards.removeAttribute('aria-busy');
+    stopLoading();
   }
 }
 $('[data-retry]').addEventListener('click',load);

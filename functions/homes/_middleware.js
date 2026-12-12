@@ -1,9 +1,10 @@
-// Render numeric Rent Manager detail URLs as static HTML with live listing data.
+// Serve readable listing URLs as HTML and redirect older links by Rent Manager ID.
 import { getDetail, getListings } from '../_lib/listings.js';
 import { renderHomeDetail, renderHomeMeta, renderHomeNotFound, renderHomeError } from '../_lib/render-home-detail.js';
 import { esc } from '../_lib/esc.js';
+import { listingPath } from '../../listing-url.js';
 
-const HOME_ID_PATH = /^\/homes\/(\d+)\/?$/;
+const HOME_DETAIL_PATH = /^\/homes\/(?:[a-z0-9]+(?:-[a-z0-9]+)*-)?(\d+)\/?$/i;
 const MAIN_CONTENT_PATTERN = '<!-- spradley-listing-content -->';
 const SHELL_PATH = '/_shell/listing/index.html';
 
@@ -28,36 +29,40 @@ function withMeta(shell, meta) {
 
 export async function onRequest({ request, next, env }) {
   const url = new URL(request.url);
-  const match = HOME_ID_PATH.exec(url.pathname);
+  const match = HOME_DETAIL_PATH.exec(url.pathname);
   if (!match || !['GET', 'HEAD'].includes(request.method)) return next();
   const id = match[1];
-
-  const shell = await fetchShell(env, url);
-  if (!shell) return next(); // no shell available — fall through to whatever static serving finds
-
   const headers = { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' };
+  async function respond(meta, render, status) {
+    if (request.method === 'HEAD') return new Response(null, { headers, status });
+    const shell = await fetchShell(env, url);
+    if (!shell) return next();
+    const page = withMeta(shell, meta).replace(MAIN_CONTENT_PATTERN, render);
+    return new Response(page, { headers, status });
+  }
 
   let detail;
+  let listings;
+  const unavailableMeta = renderHomeMeta(null, url.pathname);
   try {
+    listings = await getListings();
+    const listing = listings.find(item => item.id === id);
+    if (!listing) return respond(unavailableMeta, renderHomeNotFound, 404);
+
+    const canonicalPath = listingPath(listing);
+    if (url.pathname !== canonicalPath) {
+      return new Response(null, {
+        status: 301,
+        headers: { Location: canonicalPath + url.search, 'Cache-Control': 'public, max-age=300' }
+      });
+    }
     detail = await getDetail(id);
   } catch {
-    const page = withMeta(shell, renderHomeMeta(null, id)).replace(MAIN_CONTENT_PATTERN, () => renderHomeError(id));
-    return new Response(page, { headers, status: 503 });
+    return respond(unavailableMeta, () => renderHomeError(url.pathname), 503);
   }
 
-  if (!detail) {
-    const page = withMeta(shell, renderHomeMeta(null, id)).replace(MAIN_CONTENT_PATTERN, renderHomeNotFound);
-    return new Response(page, { headers, status: 404 });
-  }
-
-  const related = (await getListings().catch(() => []))
-    .filter(v => v.id !== id)
-    .slice(0, 3);
-
-  const meta = renderHomeMeta(detail, id);
-  const page = withMeta(shell, meta).replace(MAIN_CONTENT_PATTERN, () => renderHomeDetail(detail, related));
+  if (!detail) return respond(unavailableMeta, renderHomeNotFound, 404);
+  const related = listings.filter(v => v.id !== id).slice(0, 3);
   headers['X-Robots-Tag'] = 'index, follow';
-
-  if (request.method === 'HEAD') return new Response(null, { headers });
-  return new Response(page, { headers });
+  return respond(renderHomeMeta(detail), () => renderHomeDetail(detail, related), 200);
 }

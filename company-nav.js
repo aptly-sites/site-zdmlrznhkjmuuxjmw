@@ -26,6 +26,27 @@ document.addEventListener("keydown", event => {
   }
   function start() {
     const links = "a[href]";
+    const creditUrl = "https://www.getaptly.com/websites";
+    const hasExportedClient = Boolean(document.getElementById("_R_"));
+    function restoreFooter() {
+      const footer = document.querySelector(".footer");
+      const footerLinks = footer?.querySelector(".footer-legal > div:first-child");
+      if (footerLinks && !footerLinks.querySelector(`a[href="${creditUrl}"]`)) {
+        const credit = document.createElement("a");
+        credit.href = creditUrl;
+        credit.textContent = "Website designed by Aptly";
+        footerLinks.append(credit);
+      }
+
+      const affiliations = footer?.querySelector(".footer-affiliations");
+      if (!affiliations || affiliations.querySelector(".footer-equal-housing")) return;
+      const housing = [...footer.querySelectorAll(".footer-bottom > span")].find(
+        item => item.textContent.trim() === "Equal Housing Opportunity"
+      );
+      if (!housing) return;
+      housing.classList.add("footer-equal-housing");
+      affiliations.append(housing);
+    }
     const collect = (node, found) => {
       if (node.nodeType === Node.TEXT_NODE) {
         if (hasDiagonal(node.data)) {
@@ -40,6 +61,8 @@ document.addEventListener("keydown", event => {
       else for (const item of node.querySelectorAll(links)) found.add(item);
     };
     document.querySelectorAll(links).forEach(rewrite);
+    // The legacy client can replace the static footer when it hydrates.
+    if (hasExportedClient) restoreFooter();
     new MutationObserver(records => {
       const found = new Set();
       for (const record of records) {
@@ -47,6 +70,7 @@ document.addEventListener("keydown", event => {
         else for (const child of record.addedNodes) collect(child, found);
       }
       for (const link of found) rewrite(link);
+      if (hasExportedClient) restoreFooter();
     }).observe(document.body, { childList: true, characterData: true, subtree: true });
   }
   // Let the older exported client hydrate its original text first.

@@ -1,13 +1,16 @@
 .city-guide{scroll-margin-top:7rem}
+.city-page .city-services{background:#f7f8f9}
+.city-page .city-owner-section{background:#f1f2f3}
 .city-guide .section-heading{margin-bottom:1.2rem}
 .city-guide .section-heading h2{margin-bottom:.45rem}
 .city-guide .section-heading p:not(.eyebrow){max-width:66ch}
+#city-utilities .section-heading > p:not(.eyebrow) { width: 100%; max-width: none; }
 .city-guide-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.85rem;margin:0;padding:0}
-.city-guide-grid>li{min-width:0;padding:1rem 1.15rem;border:1px solid #dfdcd6;border-radius:.7rem;background:#fff}
+.city-guide-grid>li{min-width:0;padding:1rem 1.15rem;border:1px solid #dedfe1;border-radius:.7rem;background:#fff}
 .city-guide-grid h3{font-size:1.03rem;line-height:1.35;margin:0 0 .35rem}
 .city-guide-grid p{font-size:.9rem;line-height:1.45;margin:.25rem 0 0;overflow-wrap:anywhere}
 .city-guide a:not(.button){text-decoration:underline;text-underline-offset:.17em}
-.city-guide-note{border-left:3px solid #ad332e;background:#f6f1eb;padding:.85rem 1rem;max-width:75ch;margin:0 0 1rem}
+.city-guide-note{border-left:3px solid #ad332e;background:#f1f2f3;padding:.85rem 1rem;max-width:75ch;margin:0 0 1rem}
 .city-guide-source{margin-top:1rem;font-size:.875rem}
 .city-guide-photos {
   display: grid;
@@ -17,7 +20,7 @@
 .city-guide-photos figure {
   margin: 0;
   overflow: hidden;
-  border: 1px solid #dfdcd6;
+  border: 1px solid #dedfe1;
   border-radius: .7rem;
   background: #fff;
 }
@@ -56,10 +59,232 @@
 @media(max-width:950px){
 .header .desktop-nav,.header .nav-actions{display:none!important}
 .city-mobile-nav{display:block;position:relative;margin-left:auto;color:#222}
-.city-mobile-nav summary{padding:.65rem .85rem;background:#fff;border:1px solid #dedbd5;border-radius:.4rem}
-.city-mobile-nav nav{position:absolute;right:0;min-width:12rem;background:#fff;border:1px solid #dedbd5;border-radius:.4rem;padding:.45rem;box-shadow:0 .6rem 1.6rem #0002}
+.city-mobile-nav summary{box-sizing:border-box;min-height:44px;padding:.625rem .85rem;background:#fff;border:1px solid #d4d4d4;border-radius:10px;font-size:.875rem;font-weight:500;line-height:1.25rem}
+.city-mobile-nav nav{position:absolute;right:0;min-width:12rem;background:#fff;border:1px solid #dedfe1;border-radius:.4rem;padding:.45rem;box-shadow:0 .6rem 1.6rem #0002}
 .city-mobile-nav nav a{display:block;padding:.55rem;color:#222}
 }
-.city-guide-links{display:flex;flex-wrap:wrap;gap:.6rem 1.15rem;padding-block:1rem;border-block:1px solid #dfdcd6}
-.city-guide-links a{font-weight:650;text-decoration:underline;text-underline-offset:.2em}
-.city-share-status{font-size:.8rem}
+.city-section-nav {
+  position: sticky;
+  top: var(--city-header-height, 96px);
+  z-index: 30;
+  background: #fff;
+  box-shadow: 0 1px 0 #dedfe1, 0 6px 16px #2424260b;
+}
+.city-section-nav-inner {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding-block: .5rem;
+}
+.city-section-nav label {
+  display: grid;
+  gap: .25rem;
+  min-width: 0;
+  color: #171717;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+}
+.city-section-nav a:focus-visible {
+  outline: 2px solid #a7252b;
+  outline-offset: -2px;
+}
+.city-section-nav .city-section-nav-city { flex: 0 1 13rem; }
+.city-section-nav .city-section-nav-jump { display: none; }
+.city-section-nav-links {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: .15rem;
+  min-width: 0;
+  min-height: 44px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.city-section-nav-links a {
+  flex: none;
+  border-radius: .625rem;
+  padding: .5rem .55rem;
+  color: #252527;
+  font-size: .875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.city-section-nav-links a:is(:hover, [aria-current="location"]) {
+  background: #f7edec;
+  color: #a7252b;
+}
+html:has(.city-section-nav) {
+  scroll-padding-top: calc(var(--city-header-height, 96px) + var(--city-nav-height, 84px) + 12px);
+}
+.city-page > section[id] { scroll-margin-top: 0; }
+.city-stat-section h2 { margin: .35rem 0 1rem; }
+@media (max-width: 900px) {
+  .city-section-nav[data-ready] .city-section-nav-inner {
+    display: grid;
+    align-items: end;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+  }
+  .city-section-nav[data-ready] .city-section-nav-links { display: none; }
+  .city-section-nav[data-ready] .city-section-nav-jump { display: grid; }
+}
+/* BoardUI Button geometry with Spradley’s primary color. */
+.city-page {
+  --city-button-primary: #a7252b;
+  --city-button-primary-hover: #8c1d23;
+  --city-button-border: #d4d4d4;
+}
+.city-page :is(.button, .rental-card-actions > a) {
+  box-sizing: border-box;
+  min-height: 44px;
+  border: 1px solid var(--city-button-border);
+  border-radius: 10px;
+  gap: .375rem;
+  padding: .625rem .875rem;
+  background: #fff;
+  color: #171717;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .05);
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+.city-page :is(.button:hover, .rental-card-actions > a:hover) {
+  border-color: #a3a3a3;
+  background: #f7f7f7;
+  color: #171717;
+}
+.city-page :is(.button.red, .rental-card-actions > .rental-action-tour) {
+  border-color: transparent;
+  background: var(--city-button-primary);
+  color: #fff;
+}
+.city-page :is(.button.red, .rental-card-actions > .rental-action-tour):hover:not(:disabled) {
+  border-color: transparent;
+  background: var(--city-button-primary-hover);
+  color: #fff;
+}
+.city-page :is(.button, .rental-card-actions > a, .card-tool, .photo-prev, .photo-next):focus-visible {
+  outline: 2px solid #a7252b;
+  outline-offset: 2px;
+}
+.city-page .rental-card-actions > :is(a, span[aria-disabled="true"]) {
+  box-sizing: border-box;
+  min-height: 44px;
+  border-radius: 10px;
+  padding-inline: .25rem;
+  font-size: .8125rem;
+  white-space: normal;
+}
+.city-page .rental-card-actions > a > [aria-hidden="true"] { display: none; }
+@media (max-width: 400px) {
+  .city-page .rental-card-actions > :is(a, span[aria-disabled="true"]) { font-size: .75rem; }
+}
+.city-page :is(.card-tool, .photo-prev, .photo-next) {
+  border: 1px solid var(--city-button-border);
+  border-radius: 10px;
+}
+
+:is(#city-homes .rental-card, .rs-page .rs-card) {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  isolation: isolate;
+}
+:is(#city-homes .rental-photo-carousel, .rs-page .rs-card-media),
+:is(#city-homes .rental-photo-carousel, .rs-page .rs-card-media) > a {
+  border-radius: 0;
+}
+:is(#city-homes .rental-photo-carousel, .rs-page .rs-card-media) img {
+  /* The card clips the top corners. Keep the photo's bottom corners square. */
+  border-radius: 0 !important;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+:is(#city-homes .rental-photo-carousel, .rs-page .rs-card-media) > a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -5px;
+}
+#city-homes .rental-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-bottom: .4rem;
+}
+#city-homes .rental-card-heading :is(.listing-price, .rental-card-tools) { margin: 0; }
+#city-homes .rental-card-heading .rental-card-tools { padding: 0; }
+#city-homes .city-management-card {
+  display: flex;
+  flex-direction: column;
+}
+#city-homes .city-rentals:has(> :nth-child(3 of [data-city-photos])) > .city-management-card {
+  display: none;
+}
+.city-empty + .city-rentals { margin-top: 1rem; }
+.city-management-card .city-management-art {
+  display: grid;
+  place-items: center;
+  background: #f1f2f3;
+}
+.city-management-art::before {
+  position: absolute;
+  inset: 0;
+  background: url("/images/spradley-mark-pattern.svg") repeat center / 128px;
+  opacity: .1;
+  content: "";
+}
+#city-homes .city-management-art img {
+  position: relative;
+  max-width: min(52%, 180px);
+  object-fit: contain;
+}
+.city-management-card .listing-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: stretch;
+}
+.city-management-card .listing-info > h3 { margin-bottom: .75rem; }
+.city-management-card .city-management-actions {
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: auto;
+}
+.city-management-card .city-management-actions > a {
+  display: flex;
+  padding-inline: .75rem;
+}
+#city-homes .share-home .card-tool {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: #252527;
+  background: #fff;
+}
+#city-homes .share-home .card-tool:hover {
+  background: #f7edec;
+  color: var(--city-button-primary);
+}
+#city-homes .share-home .card-tool svg { flex-shrink: 0; }
+.city-share-status { display: block; margin-bottom: .4rem; font-size: .8rem; }
+.city-share-status:empty { margin: 0; }
+
+@media (any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(#city-homes .rental-card, .rs-page .rs-card[data-home])::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: radial-gradient(220px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%), #c24b4d26, transparent 75%);
+    opacity: 0;
+    transition: opacity 220ms ease;
+  }
+  :is(#city-homes .rental-card, .rs-page .rs-card[data-home])[data-spotlight]::after { opacity: 1; }
+}

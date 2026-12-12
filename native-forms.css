@@ -4,9 +4,9 @@
 .native-lead-form .contact-form-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .native-lead-form label {display:flex;flex-direction:column;gap:7px;font-size:14px;min-width:0}
 .native-lead-form .contact-field-wide {grid-column:1/-1}
-.native-lead-form input:not([type=checkbox]),.native-lead-form select,.native-lead-form textarea {width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid #ccc;border-radius:7px;font:inherit;color:inherit;background:#fff;box-sizing:border-box}
+.native-lead-form input:not([type=checkbox]),.native-lead-form textarea {width:100%;min-width:0;min-height:44px;padding:10px;border:1px solid var(--boardui-border-button-default,#ebebeb);border-radius:var(--boardui-radius-2lg,10px);font:inherit;color:inherit;background:#fff;box-sizing:border-box}
 .native-lead-form textarea {resize:vertical}
-.native-lead-form input:focus-visible,.native-lead-form select:focus-visible,.native-lead-form textarea:focus-visible {outline:2px solid #b5101a;outline-offset:2px}
+.native-lead-form input:focus-visible,.native-lead-form textarea:focus-visible {outline:2px solid var(--boardui-border-focus-ring,#3b82f6);outline-offset:-2px}
 .native-lead-form .contact-consent {flex-direction:row;align-items:flex-start;gap:10px;margin:18px 0;line-height:1.5}
 .native-lead-form input[type=checkbox] {flex:0 0 auto;margin:4px 0;width:17px;height:17px;accent-color:#b5101a}
 .native-lead-form .contact-consent a {text-decoration:underline}

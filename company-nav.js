@@ -11,3 +11,45 @@ document.addEventListener("keydown", event => {
   menu.open = false;
   menu.querySelector("summary").focus();
 }, true);
+
+/* Exported pages also have literal arrow glyphs, including in hydrated
+   content. Change only anchor text, without replacing nodes or links. */
+(() => {
+  const diagonal = /\u2197[\ufe0e\ufe0f]?/g;
+  const hasDiagonal = value => value.includes("\u2197");
+  function rewrite(anchor) {
+    if (!hasDiagonal(anchor.textContent)) return;
+    const walker = document.createTreeWalker(anchor, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (hasDiagonal(node.data)) node.data = node.data.replace(diagonal, "\u203a");
+    }
+  }
+  function start() {
+    const links = "a[href]";
+    const collect = (node, found) => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        if (hasDiagonal(node.data)) {
+          const link = node.parentElement?.closest(links);
+          if (link) found.add(link);
+        }
+        return;
+      }
+      if (node.nodeType !== Node.ELEMENT_NODE || !hasDiagonal(node.textContent)) return;
+      const link = node.closest(links);
+      if (link) found.add(link);
+      else for (const item of node.querySelectorAll(links)) found.add(item);
+    };
+    document.querySelectorAll(links).forEach(rewrite);
+    new MutationObserver(records => {
+      const found = new Set();
+      for (const record of records) {
+        if (record.type === "characterData") collect(record.target, found);
+        else for (const child of record.addedNodes) collect(child, found);
+      }
+      for (const link of found) rewrite(link);
+    }).observe(document.body, { childList: true, characterData: true, subtree: true });
+  }
+  // Let the older exported client hydrate its original text first.
+  if (document.readyState === "complete" || !document.getElementById("_R_")) start();
+  else window.addEventListener("load", start, { once: true });
+})();

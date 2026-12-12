@@ -13,3 +13,14 @@
 .city-mobile-nav .company-nav .company-nav-links{padding-left:.55rem}
 .mobile-panel .company-nav>summary{justify-content:space-between}
 .mobile-panel .company-nav:not([open])>.company-nav-links{display:none}
+
+/* Diagonal icons in the exported site bundles are link decorations, not a
+   signal to open a new tab. Keep their sizing but draw a forward chevron.
+   Submit buttons and other non-link icons are deliberately unaffected. */
+@supports (mask-image: url("")) {
+  a[href] svg.lucide-arrow-up-right {
+    background-color: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 18 6-6-6-6' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  a[href] svg.lucide-arrow-up-right > path { visibility: hidden; }
+}

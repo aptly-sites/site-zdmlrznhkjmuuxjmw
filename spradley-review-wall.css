@@ -1,0 +1,89 @@
+.spradley-review-wall {
+  background: #f1f2f3;
+  scroll-margin-top: 120px;
+}
+.spradley-review-wall__heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.spradley-review-wall__heading h2 { margin: 0; }
+.spradley-review-wall__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.spradley-review-wall__controls > :is(a, button) {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: .6rem .9rem;
+  border: 1px solid #c8c9cb;
+  border-radius: 10px;
+  background: #fff;
+  color: #252527;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.spradley-review-wall__controls > [hidden] { display: none; }
+.spradley-review-wall__controls > :is(a, button):hover {
+  border-color: #a7252b;
+  color: #8c1d23;
+}
+.spradley-review-wall :focus-visible {
+  outline: 2px solid #a7252b;
+  outline-offset: 3px;
+}
+.spradley-review-wall__rail {
+  max-height: min(36rem, 70vh);
+  max-height: min(36rem, 70svh);
+  overflow-y: auto;
+}
+.spradley-review-wall__rail[data-scrolling] {
+  mask-image: linear-gradient(transparent, #000 4%, #000 95%, transparent);
+}
+.spradley-review-wall__cards {
+  columns: 3;
+  column-gap: 1rem;
+}
+.spradley-review-wall__cards:not(:has(figure:nth-child(3))) { columns: 2; }
+.spradley-review-wall__cards:not(:has(figure:nth-child(2))) { columns: 1; max-width: 42rem; }
+.spradley-review-wall figure {
+  break-inside: avoid;
+  margin: 0 0 1rem;
+  padding: clamp(1.1rem, 2.8vw, 1.8rem);
+  border: 1px solid #dedfe1;
+  border-radius: 18px;
+  background: #fff;
+}
+.spradley-review-wall figure:not([data-rating="4"], [data-rating="5"]) { display: none; }
+.spradley-review-wall__stars {
+  margin: 0 0 .75rem;
+  color: #a7252b;
+  letter-spacing: .11em;
+}
+.spradley-review-wall blockquote {
+  margin: 0 0 1rem;
+  color: #252527;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.spradley-review-wall cite { display: block; font-style: normal; font-weight: 700; }
+.spradley-review-wall figcaption small { color: #555557; }
+body:has(#spradley-testimonials) .faq-section { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+body:has(#spradley-testimonials) .faq-section .home-reviews { display: none; }
+@media (max-width: 900px) {
+  .spradley-review-wall__cards { columns: 2; }
+}
+@media (max-width: 600px) {
+  .spradley-review-wall .spradley-review-wall__cards { columns: 1; }
+  body:has(#spradley-testimonials) .faq-section { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spradley-review-wall__rail { max-height: none; overflow: visible; mask-image: none; }
+}
